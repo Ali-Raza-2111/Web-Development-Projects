@@ -3,7 +3,7 @@ import { Github, Linkedin, Mail, ArrowDown, Download } from 'lucide-react';
 import { Button } from '../ui/button';
 import Magnetic from '../ui/Magnetic';
 import { animate, createTimeline, stagger, random } from 'animejs';
-import profileImg from '../../assets/Personal_Image.jpeg';
+import profileImg from '../../assets/Personal_Image.webp';
 
 const Hero = () => {
   const containerRef = useRef(null);
